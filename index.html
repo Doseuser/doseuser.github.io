@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samuel Corredor Sicua - Analista SOC Nivel 1. Monitoreo de alertas, triaje, log analysis y detección con Elastic Stack, Wazuh y Sysmon." />
+  <title>Samuel Corredor Sicua | Analista SOC Nivel 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="logo mono" aria-label="Inicio">
+        <span class="logo__dot"></span>SCS<span class="logo__sub">/soc</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+        <a href="#habilidades" data-i18n="nav_skills">Habilidades</a>
+        <a href="#proyectos" data-i18n="nav_projects">Proyectos</a>
+        <a href="#certificaciones" data-i18n="nav_certs">Certificaciones</a>
+        <a href="#formacion" data-i18n="nav_education">Formación</a>
+        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="lang-toggle mono" id="langToggle" aria-label="Cambiar idioma">EN</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="badge mono">
+            <span class="pulse"></span>
+            <span data-i18n="hero_badge">Disponible para roles SOC Nivel 1</span>
+          </span>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero_hi">Hola, soy</span><br />
+            <span class="grad">Samuel Corredor Sicua</span>
+          </h1>
+
+          <p class="hero__role mono" data-i18n="hero_role">Analista SOC Nivel 1 · Monitoreo, triaje y detección</p>
+
+          <p class="hero__lead" data-i18n="hero_lead">Separo la actividad benigna de los incidentes reales, priorizo por severidad y documento cada hallazgo en notas de caso claras, mapeadas a MITRE ATT&amp;CK.</p>
+
+          <div class="hero__cta">
+            <a href="#proyectos" class="btn btn--primary" data-i18n="cta_projects">Ver casos de análisis</a>
+            <a href="#contacto" class="btn btn--ghost" data-i18n="cta_contact">Contactar</a>
+          </div>
+
+          <ul class="stats">
+            <li><strong>2</strong><span data-i18n="stat_cases">casos documentados</span></li>
+            <li><strong>94%</strong><span data-i18n="stat_noise">menos ruido en una regla</span></li>
+            <li><strong>13/13</strong><span data-i18n="stat_tests">detecciones validadas</span></li>
+          </ul>
+        </div>
+
+        <div class="terminal" aria-label="Simulación de triaje de alertas">
+          <div class="terminal__bar">
+            <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+            <span class="terminal__title mono">soc-console — tier1</span>
+          </div>
+          <div class="terminal__body mono" id="terminalBody" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="label mono" data-i18n="about_label">// 01 — sobre mí</span>
+          <h2 data-i18n="about_title">Detección con criterio, no solo con alertas</h2>
+        </header>
+
+        <div class="about reveal">
+          <p data-i18n="about_p1">Soy candidato a Analista SOC Nivel 1 enfocado en monitoreo de alertas, análisis de logs y triaje. Construyo y pruebo detecciones en un laboratorio propio con Elastic Stack, Wazuh y Sysmon.</p>
+          <p data-i18n="about_p2">Mi objetivo es que cada alerta tenga una conclusión sustentada: si es falso positivo, lo demuestro y ajusto la regla con el alcance mínimo; si es un verdadero positivo, escalo a IR con la evidencia ordenada en una cronología.</p>
+          <p data-i18n="about_p3">Actualmente me estoy preparando para CompTIA CySA+ y curso el grado en Ciberseguridad en la Universidad Internacional de Valencia (VIU).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HABILIDADES ========== -->
+    <section id="habilidades" class="section section--alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="label mono" data-i18n="skills_label">// 02 — habilidades</span>
+          <h2 data-i18n="skills_title">Herramientas del día a día de un SOC</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card reveal">
+            <div class="card__icon">◉</div>
+            <h3 data-i18n="sk1_title">Monitoreo y triaje</h3>
+            <ul class="list">
+              <li data-i18n="sk1_a">Revisión de alertas</li>
+              <li data-i18n="sk1_b">Clasificación de verdadero y falso positivo</li>
+              <li data-i18n="sk1_c">Priorización por severidad</li>
+              <li data-i18n="sk1_d">Escalamiento a Tier 2</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">⌁</div>
+            <h3 data-i18n="sk2_title">SIEM y detección</h3>
+            <div class="chips">
+              <span class="chip">Elastic Stack</span><span class="chip">KQL</span>
+              <span class="chip">Wazuh</span><span class="chip">Sysmon</span>
+              <span class="chip">Sigma</span><span class="chip">Atomic Red Team</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">◈</div>
+            <h3 data-i18n="sk3_title">Marcos y estándares</h3>
+            <div class="chips">
+              <span class="chip chip--accent">MITRE ATT&amp;CK</span>
+              <span class="chip chip--accent">NIST CSF</span>
+            </div>
+            <p class="card__text" data-i18n="sk3_text">Mapeo de hallazgos a técnicas y tácticas para comunicar el impacto de cada alerta.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">▣</div>
+            <h3 data-i18n="sk4_title">Sistemas, redes y scripting</h3>
+            <div class="chips">
+              <span class="chip">Windows</span><span class="chip">Linux</span>
+              <span class="chip">TCP/IP</span><span class="chip">Active Directory</span>
+              <span class="chip">Python</span><span class="chip">Bash</span>
+            </div>
+          </article>
+
+          <article class="card card--wide reveal">
+            <div class="card__icon">✎</div>
+            <h3 data-i18n="sk5_title">Documentación</h3>
+            <p class="card__text" data-i18n="sk5_text">Notas de caso, cronologías de incidentes y procedimientos de escalamiento escritos para que cualquier analista pueda retomar el caso sin preguntar.</p>
+            <div class="chips">
+              <span class="chip">Case notes</span><span class="chip">Incident timelines</span><span class="chip">Escalation procedures</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROYECTOS ========== -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="label mono" data-i18n="proj_label">// 03 — casos y laboratorio</span>
+          <h2 data-i18n="proj_title">Casos de análisis del laboratorio de detección</h2>
+          <p class="section-sub" data-i18n="proj_sub">Laboratorio propio con Elastic Stack 8.14, Wazuh 4.9 y Sysmon v15.15.</p>
+        </header>
+
+        <!-- Caso 1 -->
+        <article class="case reveal">
+          <div class="case__head">
+            <div>
+              <span class="case__id mono">LC-2026-0142</span>
+              <h3 data-i18n="c1_title">Verdadero positivo: PowerShell codificado lanzado desde Outlook</h3>
+            </div>
+            <span class="verdict verdict--danger mono" data-i18n="c1_verdict">True Positive</span>
+          </div>
+          <p class="case__text" data-i18n="c1_text">Triaje de PowerShell codificado iniciado por Outlook en un endpoint Windows 11. Pivoté por eventos de DNS, red, archivos y registro para confirmar una infección con loader.</p>
+          <ol class="steps">
+            <li data-i18n="c1_s1">Pivote por DNS, red, archivos y registro</li>
+            <li data-i18n="c1_s2">Confirmación de loader</li>
+            <li data-i18n="c1_s3">Ampliación del alcance a dos hosts adicionales</li>
+            <li data-i18n="c1_s4">Aislamiento de endpoints y bloqueo del dominio</li>
+            <li data-i18n="c1_s5">Escalamiento a IR con evidencia</li>
+          </ol>
+          <div class="tags">
+            <span class="tag mono">T1059.001</span><span class="tag mono">T1105</span>
+          </div>
+        </article>
+
+        <!-- Caso 2 -->
+        <article class="case reveal">
+          <div class="case__head">
+            <div>
+              <span class="case__id mono">LC-2026-0157</span>
+              <h3 data-i18n="c2_title">Falso positivo con ajuste: fuerza bruta de 1.187 eventos</h3>
+            </div>
+            <span class="verdict verdict--ok mono" data-i18n="c2_verdict">False Positive</span>
+          </div>
+          <p class="case__text" data-i18n="c2_text">Clasifiqué la alerta como escaneo de vulnerabilidades autorizado revisando distribución de cuentas, códigos de estado, calendario de cambios e inventario de activos.</p>
+          <div class="metric">
+            <div class="metric__bar"><span style="--w:94%"></span></div>
+            <div class="metric__label mono"><span data-i18n="c2_metric">Reducción de alertas de la regla en 14 días</span><strong>−94%</strong></div>
+          </div>
+          <p class="case__text case__text--small" data-i18n="c2_scope">La exclusión se limitó a una cuenta, un host y una ventana horaria para no ocultar actividad real.</p>
+          <div class="tags">
+            <span class="tag mono">T1110</span><span class="tag mono">Tuning</span>
+          </div>
+        </article>
+
+        <!-- Caso 3 -->
+        <article class="case reveal">
+          <div class="case__head">
+            <div>
+              <span class="case__id mono">DET-WRITEUP</span>
+              <h3 data-i18n="c3_title">Detección: PowerShell codificado con descarga secundaria</h3>
+            </div>
+            <span class="verdict verdict--info mono" data-i18n="c3_verdict">Detection</span>
+          </div>
+          <p class="case__text" data-i18n="c3_text">Regla Sigma con traducción a Wazuh, validada con Atomic Red Team (13/13 detecciones en pruebas) y ajustada en tres iteraciones para eliminar falsos positivos generados por SCCM.</p>
+          <div class="tags">
+            <span class="tag mono">T1059.001</span><span class="tag mono">T1027.010</span><span class="tag mono">T1105</span><span class="tag mono">T1547.001</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICACIONES ========== -->
+    <section id="certificaciones" class="section section--alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="label mono" data-i18n="cert_label">// 04 — certificaciones</span>
+          <h2 data-i18n="cert_title">Certificaciones</h2>
+        </header>
+
+        <div class="certs-grid">
+          <article class="cert reveal">
+            <span class="cert__badge mono">eJPT v2</span>
+            <h3>eJPT v2</h3>
+            <p data-i18n="cert1">INE Security</p>
+          </article>
+          <article class="cert reveal">
+            <span class="cert__badge mono">CISCO</span>
+            <h3>Ethical Hacker</h3>
+            <p>Cisco</p>
+          </article>
+          <article class="cert cert--progress reveal">
+            <span class="cert__badge mono">CySA+</span>
+            <h3>CompTIA CySA+</h3>
+            <p data-i18n="cert3">En preparación</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FORMACIÓN ========== -->
+    <section id="formacion" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="label mono" data-i18n="edu_label">// 05 — formación</span>
+          <h2 data-i18n="edu_title">Formación</h2>
+        </header>
+
+        <div class="timeline">
+          <div class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__date mono" data-i18n="edu1_date">En curso</div>
+            <h3 data-i18n="edu1_title">Grado en Ciberseguridad</h3>
+            <p>Universidad Internacional de Valencia (VIU)</p>
+          </div>
+          <div class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__date mono">SENA</div>
+            <h3 data-i18n="edu2_title">Técnico en Sistemas</h3>
+            <p>SENA</p>
+          </div>
+          <div class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__date mono" data-i18n="edu3_date">Bachillerato</div>
+            <h3 data-i18n="edu3_title">Diploma de bachiller</h3>
+            <p>Colegio Monterosales</p>
+          </div>
+        </div>
+
+        <div class="langs reveal">
+          <h3 data-i18n="lang_title">Idiomas</h3>
+          <div class="langs__row">
+            <div class="lang-item">
+              <span data-i18n="lang_es">Español</span>
+              <span class="lang-level mono" data-i18n="lang_es_level">Nativo</span>
+            </div>
+            <div class="lang-item">
+              <span data-i18n="lang_en">Inglés</span>
+              <span class="lang-level mono">B1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section id="contacto" class="section section--alt">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <span class="label mono" data-i18n="contact_label">// 06 — contacto</span>
+          <h2 data-i18n="contact_title">¿Hablamos?</h2>
+          <p class="section-sub" data-i18n="contact_sub">Estoy abierto a oportunidades como Analista SOC Nivel 1 y a conversar sobre detección, triaje y respuesta a incidentes.</p>
+        </header>
+
+        <div class="contact-card reveal">
+          <button class="email-btn mono" id="copyEmail" type="button">
+            <span>ddarkochidori@gmail.com</span>
+            <span class="email-btn__hint" data-i18n="copy_hint">Copiar</span>
+          </button>
+
+          <div class="links">
+            <a href="mailto:ddarkochidori@gmail.com" class="link-pill mono">Email</a>
+            <a href="tel:+573108844035" class="link-pill mono">+57 310 884 4035</a>
+            <a href="https://linkedin.com/in/samuel-corredor-ba7530392" target="_blank" rel="noopener" class="link-pill mono">LinkedIn</a>
+            <a href="https://github.com/Doseuser" target="_blank" rel="noopener" class="link-pill mono">GitHub</a>
+            <a href="https://doseuser.github.io" target="_blank" rel="noopener" class="link-pill mono">Web</a>
+          </div>
+
+          <p class="location mono">📍 Armenia, Quindío, Colombia</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="mono">© <span id="year"></span> Samuel Corredor Sicua</span>
+      <a href="#inicio" class="mono" data-i18n="footer_top">↑ Volver arriba</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
